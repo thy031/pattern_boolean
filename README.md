@@ -2,7 +2,6 @@
 
 An interactive, bilingual (`EN` / `中文`) course portal for learning **Layered Boolean Operations** (`AND`, `OR`, `XOR`, `AND-NOT`) and **28nm DRC Signoff** with gated video checkpoints, a sweep-line player, interactive challenges, a Python simulator, and an 8-question concept quiz.
 
----
 
 ## Project Structure
 
@@ -25,11 +24,8 @@ pattern_l9/
 ├── narration.wav               # Full combined narration audio
 ├── README.txt                  # Legacy text readme
 └── tts.py                      # Text-to-speech generation script
-```
 
----
-
-## Quick Start (Recommended)
+Quick Start (Recommended)
 
 > **Important:** Do **not** use `python -m http.server` to serve the video. It lacks `HTTP Range (206)` support, which can cause programmatic video seeking (such as clicking **Continue video** after a checkpoint) to reset playback to `0:00`.
 
@@ -37,7 +33,6 @@ Run the included Range-capable server instead:
 
 ```bash
 python3 lesson/serve.py
-```
 
 Then open the local URL printed in your terminal (for example, `http://localhost:8765/`).
 
@@ -64,17 +59,18 @@ To rebuild narration audio and timing metadata from `boolean_drc_script.txt`:
 
 ```bash
 python3 tts.py
-```
 
-Generated audio segments, `audio_list.txt`, `captions.en.vtt`, and `timings.json` are written to `out/`.
 
----
+Generated audio segments, audio_list.txt, captions.en.vtt, and timings.json are written to out/.
 
-## Offline Usage (`file://`)
+Offline Usage (file://)
 
-Opening `index.html` directly works offline for:
-- All 4 interactive checkpoint labs
-- Embedded 15-cue bilingual captions and transcript
-- Sweep-line player, DRC challenges, Python simulator, and 8-question concept quiz
+Opening index.html directly works offline for:
 
-For smooth video seeking and automatic external `.vtt` loading, always serve over HTTP with `python3 lesson/serve.py`.
+All 4 interactive checkpoint labs
+
+Embedded 15-cue bilingual captions and transcript
+
+Sweep-line player, DRC challenges, Python simulator, and 8-question concept quiz
+
+For smooth video seeking and automatic external .vtt loading, always serve over HTTP with python3 lesson/serve.py.
