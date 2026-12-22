@@ -23,7 +23,6 @@ pattern_l9/
 ├── README.txt                  # Legacy text readme
 └── tts.py                      # Text-to-speech generation script
 
-
 Quick Start (Recommended)
 
 Important: Do not use python -m http.server to serve the video. It lacks HTTP Range (206) support, which can cause programmatic video seeking (such as clicking Continue video after a checkpoint) to reset playback to 0:00.
