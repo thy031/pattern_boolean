@@ -27,9 +27,13 @@ pattern_l9/
 └── tts.py                      # Text-to-speech generation script
 ```
 
+<<<<<<< HEAD
 ---
 
 ## Quick Start (Recommended)
+=======
+Quick Start (Recommended)
+>>>>>>> origin/main
 
 > **Important:** Do **not** use `python -m http.server` to serve the video. It lacks `HTTP Range (206)` support, which can cause programmatic video seeking (such as clicking **Continue video** after a checkpoint) to reset playback to `0:00`.
 
@@ -77,4 +81,14 @@ Opening `index.html` directly works offline for:
 - Embedded 15-cue bilingual captions and transcript
 - Sweep-line player, DRC challenges, Python simulator, and 8-question concept quiz
 
+<<<<<<< HEAD
 For smooth video seeking and automatic external `.vtt` loading, always serve over HTTP with `python3 lesson/serve.py`.
+=======
+All 4 interactive checkpoint labs
+
+Embedded 15-cue bilingual captions and transcript
+
+Sweep-line player, DRC challenges, Python simulator, and 8-question concept quiz
+
+For smooth video seeking and automatic external .vtt loading, always serve over HTTP with python3 lesson/serve.py.
+>>>>>>> origin/main
